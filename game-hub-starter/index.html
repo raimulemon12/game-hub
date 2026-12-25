@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="ja">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#10141d">
+  <title>GAME HUB</title>
+  <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="./"><span class="brand-mark">G</span> GAME HUB</a>
+    <nav><a href="#games">GAMES</a><a href="#ranking">RANKING</a><a href="#about">ABOUT</a></nav>
+    <button class="profile" id="profileButton">プレイヤー設定</button>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="eyebrow"><span class="live-dot"></span> YOUR ARCADE, YOUR RECORD</div>
+      <h1>PLAY.<br><span>CHALLENGE.</span><br>LEVEL UP.</h1>
+      <p>遊ぶ。挑戦する。記録を更新する。<br>4つのゲームから、あなたのお気に入りを見つけよう。</p>
+      <a class="primary-button" href="#games">ゲームを選ぶ <span>↗</span></a>
+      <div class="hero-note">A COLLECTION OF GAMES · MORE COMING SOON</div>
+    </section>
+
+    <section class="section" id="games">
+      <div class="section-heading"><div><div class="eyebrow">SELECT YOUR GAME</div><h2>GAMES <span>01—04</span></h2></div><p>それぞれ違う面白さ、<br>それぞれのランキング。</p></div>
+      <div class="game-grid" id="gameGrid"></div>
+    </section>
+
+    <section class="ranking-panel" id="ranking">
+      <div><div class="eyebrow">THE BEST PLAYERS</div><h2>RANKING</h2><p>各ゲームの上位プレイヤーを掲載予定。<br>オンラインランキングは準備中です。</p></div>
+      <div class="ranking-placeholder"><span class="trophy">✦</span><strong>YOUR NAME HERE</strong><small>TOP PLAYER, SOMEDAY.</small></div>
+    </section>
+
+    <section class="section about" id="about">
+      <div class="eyebrow">ABOUT GAME HUB</div><h2>One hub.<br>Many ways to play.</h2>
+      <p>GAME HUBは、じっくり遊び込めるゲームを少しずつ追加していくオンラインゲームプラットフォームです。</p>
+    </section>
+  </main>
+  <footer><span>GAME HUB</span><span>PLAY FAIR. HAVE FUN.</span></footer>
+
+  <dialog id="profileDialog">
+    <form method="dialog" class="dialog-inner">
+      <button class="close" aria-label="閉じる">×</button>
+      <div class="eyebrow">PLAYER PROFILE</div><h2>プレイヤー名</h2>
+      <p>ランキングに表示するニックネームを設定できます。</p>
+      <label for="nickname">ニックネーム</label>
+      <input id="nickname" maxlength="16" placeholder="Player" autocomplete="nickname">
+      <button class="primary-button" id="saveNickname" type="button">保存する</button>
+      <small class="local-note">現在はこのブラウザ内に仮保存します。オンラインアカウント連携は後で実装します。</small>
+    </form>
+  </dialog>
+  <script src="assets/js/app.js"></script>
+</body>
+</html>
