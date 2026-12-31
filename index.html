@@ -48,9 +48,9 @@
       <label for="nickname">ニックネーム</label>
       <input id="nickname" maxlength="16" placeholder="Player" autocomplete="nickname">
       <button class="primary-button" id="saveNickname" type="button">保存する</button>
-      <small class="local-note">現在はこのブラウザ内に仮保存します。オンラインアカウント連携は後で実装します。</small>
+      <small class="local-note" id="profileStatus" role="status">オンライン接続を確認しています...</small>
     </form>
   </dialog>
-  <script src="assets/js/app.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
 </body>
 </html>
